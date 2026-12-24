@@ -25,7 +25,7 @@ function render(){
    var sl=statusLabel(p.status);
    var localName=(p.local&&p.local[lang])||p.local&&p.local.en||"";
    var sourceHtml=p.source_url?'<a href="'+p.source_url+'" rel="noopener" target="_blank">'+p.source_name+'</a>':RA5.t("common.notverified");
-   card.innerHTML='<div class="photo" aria-hidden="true">'+(p.icon||"🌿")+'</div>'+
+   card.innerHTML=(p.image?'<div class="photo"><img loading="lazy" alt=""></div><small class="credit"></small>':'<div class="photo"><span>'+RA5.t("plants.photo")+'</span></div>')+
     '<h3></h3><p><span class="status '+sl.cls+'"></span></p>'+
     '<dl><dt>'+RA5.t("plants.common")+'</dt><dd class="c"></dd>'+
     '<dt>'+RA5.t("plants.local")+'</dt><dd class="l"></dd>'+
@@ -43,6 +43,10 @@ function render(){
    card.querySelector(".a").textContent=p.authority;
    card.querySelector(".s").innerHTML=sourceHtml;
    try{card.querySelector(".v").textContent=new Intl.DateTimeFormat({en:"en-IN",hi:"hi-IN",mr:"mr-IN",te:"te-IN",ta:"ta-IN"}[lang]+"-u-nu-latn",{day:"numeric",month:"long",year:"numeric"}).format(new Date(p.verified+"T00:00:00"));}catch(e){card.querySelector(".v").textContent=p.verified;}
+    var img=card.querySelector(".photo img");
+    if(img){img.src=p.image;img.alt=p.common+" ("+p.botanical+")";}
+    var cred=card.querySelector(".credit");
+    if(cred&&p.image_credit){cred.innerHTML='Photo: <a href="'+p.image_source+'" rel="noopener" target="_blank"></a>';cred.querySelector("a").textContent=p.image_credit;}
    grid.appendChild(card);
   });
  }
