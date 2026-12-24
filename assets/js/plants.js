@@ -25,7 +25,7 @@ function render(){
    var sl=statusLabel(p.status);
    var localName=(p.local&&p.local[lang])||p.local&&p.local.en||"";
    var sourceHtml=p.source_url?'<a href="'+p.source_url+'" rel="noopener" target="_blank">'+p.source_name+'</a>':RA5.t("common.notverified");
-   card.innerHTML=(p.image?'<div class="photo"><img loading="lazy" alt=""></div><small class="credit"></small>':'<div class="photo"><span>'+RA5.t("plants.photo")+'</span></div>')+
+   card.innerHTML=(p.image?'<div class="photo"><img loading="lazy" alt=""></div><small class="credit"></small>':'<div class="photo"><span>'+p.common+'</span></div>')+
     '<h3></h3><p><span class="status '+sl.cls+'"></span></p>'+
     '<dl><dt>'+RA5.t("plants.common")+'</dt><dd class="c"></dd>'+
     '<dt>'+RA5.t("plants.local")+'</dt><dd class="l"></dd>'+
