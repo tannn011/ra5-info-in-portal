@@ -20,8 +20,7 @@ stored only in the visitor's browser (localStorage key `ra5_lang`).
   references, about
 - `lang/en.js hi.js mr.js te.js ta.js` — 252 keys each, no machine
   translation at page load; only the chosen file (+ English fallback) loads
-- `data/plants.json` (10 plants, with source + verified date; unlisted
-  plants are "Not verified"), `data/states.json` (21 states/UTs, all
+- `data/plants.json` (24 plants incl. varieties/relatives, real iNaturalist photos credited per card; unlisted status stays "Not verified"), `data/states.json` (21 states/UTs, all
   "Not verified" until a gazette/excise source is linked)
 - `assets/css/style.css`, `assets/js/i18n.js common.js plants.js
   states.js quiz.js`
@@ -50,3 +49,7 @@ stored only in the visitor's browser (localStorage key `ra5_lang`).
 - Sec. 64A immunity: voluntary completed treatment at govt/recognised
   institution for Sec. 27 / small-quantity addicts
 - Opium poppy cultivation: only CBN-licensed notified tracts, Sec. 18(c)
+
+## Updates
+- Dec 2026: real plant photos (iNaturalist, credited) replaced placeholder icons; 14 varieties/relatives added (24 plants total).
+- The repeated Disclaimer box was removed from every page at the researcher's request; the top identification strip remains.
