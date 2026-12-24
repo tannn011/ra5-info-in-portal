@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="RA5.info.in Portal">
+<rect width="512" height="512" fill="#ffffff"/>
+<line x1="330" y1="330" x2="468" y2="468" stroke="#0b3a66" stroke-width="64" stroke-linecap="round"/>
+<circle cx="212" cy="212" r="192" fill="#e9f4e3" stroke="#0b3a66" stroke-width="46"/>
+<g transform="translate(212 256) scale(1.22) translate(-212 -256)">
+<path d="M212 268C150 260 100 210 92 128c76 4 126 52 128 122 0 10-2 16-8 18z" fill="#5cb84f"/>
+<path d="M218 262c4-87 54-144 132-157 8 80-45 150-132 157z" fill="#2f8f3e"/>
+<path d="M212 262L132 158M220 256c24-44 56-82 94-112" fill="none" stroke="#2f8f3e" stroke-width="9" stroke-linecap="round"/>
+<path d="M212 262v48" fill="none" stroke="#2f8f3e" stroke-width="11" stroke-linecap="round"/>
+</g>
+</svg>

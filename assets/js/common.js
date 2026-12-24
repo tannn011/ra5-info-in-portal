@@ -51,3 +51,6 @@ document.addEventListener("DOMContentLoaded",function(){
  notice.parentNode.insertBefore(bar,notice);
 });
 })();
+
+/* Browser tab and phone icon */
+[["icon","assets/images/ra5-icon.svg"],["apple-touch-icon","assets/images/ra5-icon-180.png"]].forEach(function(i){var l=document.createElement("link");l.rel=i[0];l.href=i[1];document.head.appendChild(l);});
