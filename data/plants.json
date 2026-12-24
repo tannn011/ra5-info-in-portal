@@ -21,6 +21,48 @@
   "image_source": "https://www.inaturalist.org/taxa/75997-Cannabis-sativa"
  },
  {
+  "id": "cannabis-indica",
+  "common": "Cannabis indica (Indian cannabis variety)",
+  "botanical": "Cannabis sativa subsp. indica",
+  "local": {
+   "en": "Indian cannabis",
+   "hi": "भारतीय कैनबिस",
+   "mr": "भारतीय कॅनबिस",
+   "te": "భారతీయ కానబిస్",
+   "ta": "இந்திய கேனபிஸ்"
+  },
+  "status": "prohibited",
+  "note_key": "pl.cannabis-indica.note",
+  "authority": "NDPS Act, 1985, Sections 2 (genus Cannabis), 8 and 20",
+  "source_name": "NDPS Act, 1985 (India Code)",
+  "source_url": "https://www.indiacode.nic.in/handle/123456789/2059",
+  "verified": "2026-12-23",
+  "image": "assets/images/cannabis-indica.jpg",
+  "image_credit": "© ximena Palma, CC BY-NC, via iNaturalist",
+  "image_source": "https://www.inaturalist.org/taxa/542317-Cannabis-sativa-indica"
+ },
+ {
+  "id": "hemp",
+  "common": "Hemp (fibre-type Cannabis sativa)",
+  "botanical": "Cannabis sativa (fibre type)",
+  "local": {
+   "en": "Hemp, fibre cannabis",
+   "hi": "हेम्प (रेशा कैनबिस)",
+   "mr": "हेम्प (तंतू कॅनबिस)",
+   "te": "హెంప్ (ఫైబర్ కానబిస్)",
+   "ta": "சணல் (நார் கேனபிஸ்)"
+  },
+  "status": "licence",
+  "note_key": "pl.hemp.note",
+  "authority": "State/Central rules for permitted hemp purposes under NDPS Section 10 — see Cannabis page",
+  "source_name": "NDPS Act, 1985 (India Code)",
+  "source_url": "https://www.indiacode.nic.in/handle/123456789/2059",
+  "verified": "2026-12-23",
+  "image": "assets/images/hemp.jpg",
+  "image_credit": "© Alexander Iosipenko, CC BY-NC, via iNaturalist",
+  "image_source": "https://www.inaturalist.org/taxa/239732-Cannabis-sativa-spontanea"
+ },
+ {
   "id": "opium-poppy",
   "common": "Opium poppy",
   "botanical": "Papaver somniferum",
@@ -42,6 +84,27 @@
   "image_source": "https://www.inaturalist.org/taxa/78346-Papaver-somniferum"
  },
  {
+  "id": "papaver-setigerum",
+  "common": "Wild opium poppy relative",
+  "botanical": "Papaver somniferum subsp. setigerum",
+  "local": {
+   "en": "Wild opium poppy relative",
+   "hi": "जंगली अफीम पोस्ता संबंधी",
+   "mr": "रानटी अफू खसखस नातेवाईक",
+   "te": "అడవి నల్లమందు గసగసాల బంధువు",
+   "ta": "காட்டு அபின் கசகசா உறவினர்"
+  },
+  "status": "licence",
+  "note_key": "pl.papaver-setigerum.note",
+  "authority": "NDPS Act Section 2 definition of opium poppy; Section 18 cultivation controls",
+  "source_name": "NDPS Act, 1985 (India Code)",
+  "source_url": "https://www.indiacode.nic.in/handle/123456789/2059",
+  "verified": "2026-12-23",
+  "image": "assets/images/papaver-setigerum.jpg",
+  "image_credit": "© Leighan Mossop, CC BY-NC, via iNaturalist",
+  "image_source": "https://www.inaturalist.org/taxa/785642-Papaver-somniferum-setigerum"
+ },
+ {
   "id": "coca",
   "common": "Coca plant",
   "botanical": "Erythroxylum coca",
@@ -61,6 +124,48 @@
   "image": "assets/images/coca.jpg",
   "image_credit": "© Riley Fortier, CC BY-NC, via iNaturalist",
   "image_source": "https://www.inaturalist.org/taxa/64337-Erythroxylum-coca"
+ },
+ {
+  "id": "coca-ipadu",
+  "common": "Amazonian coca (ipadu)",
+  "botanical": "Erythroxylum coca var. ipadu",
+  "local": {
+   "en": "Ipado coca",
+   "hi": "इपादु कोका",
+   "mr": "इपादु कोका",
+   "te": "ఇపాడు కోకా",
+   "ta": "இபாடு கோகா"
+  },
+  "status": "prohibited",
+  "note_key": "pl.coca-ipadu.note",
+  "authority": "NDPS Act, 1985, Sections 2, 8 and 18 (coca plant)",
+  "source_name": "NDPS Act, 1985 (India Code)",
+  "source_url": "https://www.indiacode.nic.in/handle/123456789/2059",
+  "verified": "2026-12-23",
+  "image": "assets/images/coca-ipadu.jpg",
+  "image_credit": "© Smithsonian Institution, CC BY-NC-SA, via iNaturalist",
+  "image_source": "https://www.inaturalist.org/taxa/416633-Erythroxylum-coca-ipadu"
+ },
+ {
+  "id": "coca-novogranatense",
+  "common": "Colombian coca",
+  "botanical": "Erythroxylum novogranatense",
+  "local": {
+   "en": "Colombian coca",
+   "hi": "कोलंबियाई कोका",
+   "mr": "कोलंबियन कोका",
+   "te": "కొలంబియన్ కోకా",
+   "ta": "கொலம்பிய கோகா"
+  },
+  "status": "prohibited",
+  "note_key": "pl.coca-novogranatense.note",
+  "authority": "NDPS Act, 1985, Sections 2 (genus Erythroxylum), 8 and 18",
+  "source_name": "NDPS Act, 1985 (India Code)",
+  "source_url": "https://www.indiacode.nic.in/handle/123456789/2059",
+  "verified": "2026-12-23",
+  "image": "assets/images/coca-novogranatense.jpg",
+  "image_credit": "© Joey Santore, CC BY, via iNaturalist",
+  "image_source": "https://www.inaturalist.org/taxa/416639-Erythroxylum-novogranatense"
  },
  {
   "id": "tulsi",
@@ -105,25 +210,88 @@
   "image_source": "https://www.inaturalist.org/taxa/182191-Withania-somnifera"
  },
  {
-  "id": "neem",
-  "common": "Neem",
-  "botanical": "Azadirachta indica",
+  "id": "khat",
+  "common": "Khat",
+  "botanical": "Catha edulis",
   "local": {
-   "en": "Neem",
-   "hi": "नीम",
-   "mr": "कडुलिंब",
-   "te": "వేప",
-   "ta": "வேம்பு"
+   "en": "Khat, Miraa, Qat",
+   "hi": "ख़ात, मीरा",
+   "mr": "खात, मीरा",
+   "te": "ఖాట్, మీరా",
+   "ta": "காட், மீரா"
   },
   "status": "unverified",
-  "note_key": "pl.neem.note",
+  "note_key": "pl.khat.note",
   "authority": "Not verified against an official NDPS source for this portal",
   "source_name": "",
   "source_url": "",
   "verified": "2026-12-23",
-  "image": "assets/images/neem.jpg",
-  "image_credit": "© Dr M Chin Sue Min, CC BY-NC, via iNaturalist",
-  "image_source": "https://www.inaturalist.org/observations/32264231"
+  "image": "assets/images/khat.jpg",
+  "image_credit": "© Nick Helme, CC BY-NC, via iNaturalist",
+  "image_source": "https://www.inaturalist.org/taxa/190367-Catha-edulis"
+ },
+ {
+  "id": "kratom",
+  "common": "Kratom",
+  "botanical": "Mitragyna speciosa",
+  "local": {
+   "en": "Kratom",
+   "hi": "क्रैटम",
+   "mr": "क्रॅटम",
+   "te": "క్రాటమ్",
+   "ta": "கிராட்டம்"
+  },
+  "status": "unverified",
+  "note_key": "pl.kratom.note",
+  "authority": "Not verified against an official NDPS source for this portal",
+  "source_name": "",
+  "source_url": "",
+  "verified": "2026-12-23",
+  "image": "assets/images/kratom.jpg",
+  "image_credit": "© gray_cell, CC BY-NC, via iNaturalist",
+  "image_source": "https://www.inaturalist.org/observations/421128656"
+ },
+ {
+  "id": "salvia",
+  "common": "Salvia divinorum",
+  "botanical": "Salvia divinorum",
+  "local": {
+   "en": "Salvia, Diviner's sage",
+   "hi": "साल्विया",
+   "mr": "साल्विया",
+   "te": "సాల్వియా",
+   "ta": "சால்வியா"
+  },
+  "status": "unverified",
+  "note_key": "pl.salvia.note",
+  "authority": "Not verified against an official NDPS source for this portal",
+  "source_name": "",
+  "source_url": "",
+  "verified": "2026-12-23",
+  "image": "assets/images/salvia.jpg",
+  "image_credit": "© David Morales, CC BY-NC, via iNaturalist",
+  "image_source": "https://www.inaturalist.org/taxa/281359-Salvia-divinorum"
+ },
+ {
+  "id": "jimsonweed",
+  "common": "Jimsonweed (Datura stramonium)",
+  "botanical": "Datura stramonium",
+  "local": {
+   "en": "Jimsonweed, Thorn apple",
+   "hi": "जिमसन वीड, धतूरा",
+   "mr": "जिमसन वीड, धोतर",
+   "te": "జిమ్సన్ వీడ్, దత్తుర",
+   "ta": "ஜிம்சன் வீட், ஊமத்தை"
+  },
+  "status": "unverified",
+  "note_key": "pl.jimsonweed.note",
+  "authority": "Not verified against an official NDPS source for this portal. Toxic plant — do not consume.",
+  "source_name": "",
+  "source_url": "",
+  "verified": "2026-12-23",
+  "image": "assets/images/jimsonweed.jpg",
+  "image_credit": "© apachegunship, CC BY-NC, via iNaturalist",
+  "image_source": "https://www.inaturalist.org/observations/421547118"
  },
  {
   "id": "dhatura",
@@ -145,6 +313,132 @@
   "image": "assets/images/dhatura.jpg",
   "image_credit": "CC0, via iNaturalist",
   "image_source": "https://www.inaturalist.org/taxa/48602-Datura-metel"
+ },
+ {
+  "id": "corn-poppy",
+  "common": "Corn poppy (red poppy)",
+  "botanical": "Papaver rhoeas",
+  "local": {
+   "en": "Corn poppy, Red poppy",
+   "hi": "लाल पोस्ता",
+   "mr": "लाल खसखस",
+   "te": "ఎర్ర గసగసాలు",
+   "ta": "சிவப்பு கசகசா"
+  },
+  "status": "unverified",
+  "note_key": "pl.corn-poppy.note",
+  "authority": "Not verified against an official NDPS source for this portal",
+  "source_name": "",
+  "source_url": "",
+  "verified": "2026-12-23",
+  "image": "assets/images/corn-poppy.jpg",
+  "image_credit": "© Radek Walkowiak, CC BY, via iNaturalist",
+  "image_source": "https://www.inaturalist.org/taxa/54404-Papaver-rhoeas"
+ },
+ {
+  "id": "ephedra",
+  "common": "Ephedra (Somlata)",
+  "botanical": "Ephedra gerardiana",
+  "local": {
+   "en": "Ephedra, Somlata",
+   "hi": "एफ़ेड्रा, सोमलता",
+   "mr": "एफ़ेड्रा, सोमलता",
+   "te": "ఎఫెడ్రా, సోమలత",
+   "ta": "எஃபெட்ரா, சோமலதா"
+  },
+  "status": "unverified",
+  "note_key": "pl.ephedra.note",
+  "authority": "Not verified against an official NDPS source for this portal",
+  "source_name": "",
+  "source_url": "",
+  "verified": "2026-12-23",
+  "image": "assets/images/ephedra.jpg",
+  "image_credit": "© madfox, CC BY-NC, via iNaturalist",
+  "image_source": "https://www.inaturalist.org/taxa/135477-Ephedra-gerardiana"
+ },
+ {
+  "id": "tobacco",
+  "common": "Tobacco",
+  "botanical": "Nicotiana tabacum",
+  "local": {
+   "en": "Tobacco",
+   "hi": "तम्बाकू",
+   "mr": "तंबाखू",
+   "te": "పొగాకు",
+   "ta": "புகையிலை"
+  },
+  "status": "unverified",
+  "note_key": "pl.tobacco.note",
+  "authority": "Not verified against an official NDPS source for this portal",
+  "source_name": "",
+  "source_url": "",
+  "verified": "2026-12-23",
+  "image": "assets/images/tobacco.jpg",
+  "image_credit": "CC0, via iNaturalist",
+  "image_source": "https://www.inaturalist.org/taxa/873768-Nicotiana-tabacum"
+ },
+ {
+  "id": "areca",
+  "common": "Areca nut palm (betel nut)",
+  "botanical": "Areca catechu",
+  "local": {
+   "en": "Areca nut, Betel nut",
+   "hi": "सुपारी",
+   "mr": "सुपारी",
+   "te": "వక్క",
+   "ta": "பாக்கு"
+  },
+  "status": "unverified",
+  "note_key": "pl.areca.note",
+  "authority": "Not verified against an official NDPS source for this portal",
+  "source_name": "",
+  "source_url": "",
+  "verified": "2026-12-23",
+  "image": "assets/images/areca.jpg",
+  "image_credit": "CC0, via iNaturalist",
+  "image_source": "https://www.inaturalist.org/taxa/83108-Areca-catechu"
+ },
+ {
+  "id": "morning-glory",
+  "common": "Morning glory",
+  "botanical": "Ipomoea tricolor",
+  "local": {
+   "en": "Morning glory",
+   "hi": "मॉर्निंग ग्लोरी",
+   "mr": "मॉर्निंग ग्लोरी",
+   "te": "మార్నింగ్ గ్లోరీ",
+   "ta": "மார்னிங் குளோரி"
+  },
+  "status": "unverified",
+  "note_key": "pl.morning-glory.note",
+  "authority": "Not verified against an official NDPS source for this portal",
+  "source_name": "",
+  "source_url": "",
+  "verified": "2026-12-23",
+  "image": "assets/images/morning-glory.jpg",
+  "image_credit": "CC0, via iNaturalist",
+  "image_source": "https://www.inaturalist.org/observations/421522179"
+ },
+ {
+  "id": "neem",
+  "common": "Neem",
+  "botanical": "Azadirachta indica",
+  "local": {
+   "en": "Neem",
+   "hi": "नीम",
+   "mr": "कडुलिंब",
+   "te": "వేప",
+   "ta": "வேம்பு"
+  },
+  "status": "unverified",
+  "note_key": "pl.neem.note",
+  "authority": "Not verified against an official NDPS source for this portal",
+  "source_name": "",
+  "source_url": "",
+  "verified": "2026-12-23",
+  "image": "assets/images/neem.jpg",
+  "image_credit": "© Dr M Chin Sue Min, CC BY-NC, via iNaturalist",
+  "image_source": "https://www.inaturalist.org/observations/32264231"
  },
  {
   "id": "aloe",

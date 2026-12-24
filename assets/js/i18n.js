@@ -23,14 +23,14 @@ function load(lang,cb){
  current=lang;window.RA5_I18N=window.RA5_I18N||{};
  function done(){dict=window.RA5_I18N[lang]||{};if(lang==="en")enDict=dict;apply();if(cb)cb();}
  if(window.RA5_I18N[lang]){done();return;}
- var s=document.createElement("script");s.src="lang/"+lang+".js?v=6";
+ var s=document.createElement("script");s.src="lang/"+lang+".js?v=7";
  s.onload=done;s.onerror=function(){if(lang!=="en")load("en",cb);else if(cb)cb();};
  document.head.appendChild(s);
 }
 function loadEnThen(lang){
  if(lang==="en"){load("en");return;}
  if(window.RA5_I18N.en){enDict=window.RA5_I18N.en;load(lang);return;}
- var s=document.createElement("script");s.src="lang/en.js?v=6";
+ var s=document.createElement("script");s.src="lang/en.js?v=7";
  s.onload=function(){enDict=window.RA5_I18N.en;load(lang);};
  s.onerror=function(){load(lang);};
  document.head.appendChild(s);
