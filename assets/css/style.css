@@ -61,7 +61,10 @@ th,td{border-bottom:1px solid var(--line);padding:.6rem .7rem;text-align:left;ve
 th{background:var(--navy);color:#fff}tr:nth-child(even) td{background:#f7fafc}
 small.note{color:#33475b;display:block;margin-top:.2rem}
 .filters{display:flex;gap:.6rem;flex-wrap:wrap;align-items:end;margin:1rem 0}
-.filters .fld{display:flex;flex-direction:column;gap:.2rem;font-weight:700}
+.filters .fld{display:flex;flex-direction:column;gap:.2rem;font-weight:700;flex:0 1 340px;min-width:0}
+.filters .fld:last-child{flex-basis:300px}
+.filters .txt{flex:none;width:100%;height:auto;padding:.55rem .65rem}
+.filters select.txt{flex:none;width:100%}
 .plantgrid{display:grid;gap:.9rem;grid-template-columns:1fr;margin:1rem 0}
 @media(min-width:620px){.plantgrid{grid-template-columns:1fr 1fr}}
 @media(min-width:960px){.plantgrid{grid-template-columns:repeat(3,1fr)}}
