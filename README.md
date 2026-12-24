@@ -1,7 +1,7 @@
 # RA5.info.in Portal
 
 Independent educational research portal on India's NDPS Act, 1985.
-Not legal advice. Not a government website. No personal data collected.
+No personal data collected.
 No information on growing, processing, extracting or using drugs.
 
 ## Run locally
